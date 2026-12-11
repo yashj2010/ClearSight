@@ -1,0 +1,9 @@
+# Local run output
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.log
+__pycache__/
+*.py[cod]
+.venv/
